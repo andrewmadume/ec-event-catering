@@ -31,7 +31,7 @@ export const images = {
   starters: "photo-1547592180-85f173990554",
   mains: "photo-1544025162-d76694265947",
   desserts: "photo-1488477181946-6428a0291777",
-  drinks: "photo-1513558161293-cdaf765edfd7",
+  drinks: "photo-1544145945-f90425340c7e",
 };
 export const services = [
   {
