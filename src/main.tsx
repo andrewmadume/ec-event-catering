@@ -1535,7 +1535,8 @@ function PageEffects() {
   const { pathname, hash } = useLocation();
   useEffect(() => {
     if (!hash) window.scrollTo(0, 0);
-    const [title, description] = pageMeta[pathname] || [
+    const routePath = pathname.replace(/\/+$/, "") || "/";
+    const [title, description] = pageMeta[routePath] || [
       "Page not found",
       "Find your way back to EC Event Catering.",
     ];
@@ -1552,7 +1553,7 @@ function PageEffects() {
         canonical.rel = "canonical";
         document.head.appendChild(canonical);
       }
-      canonical.href = site.url + pathname;
+      canonical.href = site.url + routePath;
     }
     document.getElementById("main-content")?.focus({ preventScroll: true });
   }, [pathname, hash]);
