@@ -1943,6 +1943,14 @@ textarea {
     font-size: 0.4rem;
   }
 }
+@media (max-width: 380px) {
+  .nav-shell { gap: 10px; }
+  .nav-shell .brand { gap: 9px; }
+  .nav-shell .brand-name { font-size: .78rem; letter-spacing: .12em; }
+  .nav-shell .brand-name small { display: none; }
+  .nav-shell .monogram { width: 45px; height: 47px; font-size: 2.2rem; }
+  .hero h1 { font-size: 2.65rem; }
+}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
